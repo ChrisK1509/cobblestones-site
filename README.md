@@ -6,6 +6,7 @@ Edit → commit → push, and the site updates in about a minute.
 ## Files
 - `index.html` — home page
 - `bylaws.html` — the chapter bylaws written out in full (v3.0, March 2026); diagrams in `assets/img/bylaws/`
+- `supporters.html` — Our Supporters: one card per charity event, newest first, between `<!-- EVENTS:START -->` and `<!-- EVENTS:END -->`; images in `assets/img/supporters/`
 - `shop.html`, `media.html`, `members.html`, `president.html` — sub-pages (currently "Coming Soon")
 - `assets/css/site.css` — all styles (mobile rules at the bottom)
 - `assets/js/site.js` — menu, contact popup, copy buttons, scroll-reveal, crest tilt
